@@ -1,0 +1,156 @@
+/* ===== BODY & CONTAINER ===== */
+body {
+    background-color: #f4f4f9; /* soft, neutral background */
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color: #333333;
+    margin: 0;
+    padding: 0;
+}
+
+#container {
+    width: 800px;
+    margin: 40px auto;
+    padding: 20px 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== HEADINGS ===== */
+h1 {
+    font-family: "Arial Black", Gadget, sans-serif;
+    font-size: 64px;
+    color: #2e3a59;
+    margin: 0 0 10px 0;
+    text-align: center;
+}
+
+h2 {
+    font-size: 24px;
+    color: #4f5d7a;
+    font-weight: normal;
+    margin-top: 0;
+    text-align: center;
+}
+
+h3 {
+    font-size: 22px;
+    color: #2e3a59;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+/* ===== PARAGRAPHS ===== */
+p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 6px 0;
+}
+
+/* ===== MENU ===== */
+#menu {
+    width: 180px;
+    float: left;
+    margin-right: 20px;
+}
+
+#menu ul {
+    list-style: none;
+    padding: 0;
+}
+
+#menu li {
+    background-color: #e0f0ff;
+    border: 1px solid #2e3a59;
+    margin: 6px 0;
+    padding: 8px;
+    border-radius: 6px;
+    text-align: center;
+    transition: background 0.3s, color 0.3s;
+}
+
+#menu a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #2e3a59;
+}
+
+#menu li:hover {
+    background-color: #2e3a59;
+}
+
+#menu li:hover a {
+    color: #ffffff;
+}
+
+/* ===== MAIN CONTENT ===== */
+#main {
+    margin-left: 210px;
+}
+
+#main a {
+    color: #1e90ff;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+#main a:hover {
+    color: #ff6600;
+}
+
+/* ===== FOOTER ===== */
+#footer {
+    clear: both;
+    margin-top: 30px;
+    padding: 15px 0;
+    background-color: #2e3a59;
+    text-align: center;
+    border-radius: 8px;
+}
+
+#footer p {
+    color: #ffffff;
+    font-size: 14px;
+}
+
+#footer a {
+    color: #1e90ff;
+    text-decoration: underline;
+}
+
+#footer a:hover {
+    color: #ff6600;
+}
+
+/* ===== IMAGES ===== */
+.rightfloat {
+    float: right;
+    margin: 10px;
+    border: 2px solid #2e3a59;
+    border-radius: 8px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+    #container {
+        width: 90%;
+        padding: 15px;
+    }
+
+    #menu {
+        float: none;
+        width: 100%;
+        margin: 0 0 20px 0;
+    }
+
+    #main {
+        margin-left: 0;
+    }
+
+    .rightfloat {
+        float: none;
+        display: block;
+        margin: 0 auto 20px auto;
+    }
+}
